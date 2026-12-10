@@ -27,8 +27,9 @@ if A == nil then else end
 if A == 1 then a1()end
 if A == 2 then a2()end
 if A == 3 then a3()end
-if A == 4 then back = -2; return end
-
+if A == 4 then exit()end
+back = -1
+end
 
 function a1()
 LASSIE("libanogs.so", 0x24D638, "h00 00 80 D2 C0 03 5F D6", 32); --fix crash
