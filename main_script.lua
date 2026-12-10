@@ -610,14 +610,15 @@ gg.toast(" ᴀᴄᴛɪᴠᴀᴛᴇᴅ")
 end
 end
  
+function exit()
+os.exit()
+end
 while true do
-    if gg.isVisible(true) then
-        back = 1
-        gg.setVisible(false)
-    end
-    if back == 1 then
-        main()
-    elseif back == -2 then
-        break
-    end
+if gg.isVisible(true) then
+back = 1
+gg.setVisible(false)
+end
+if back == 1 then
+main()
+end
 end
